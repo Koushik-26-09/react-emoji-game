@@ -1,0 +1,25 @@
+/* Write your code here. */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-image: linear-gradient(to bottom, #9796f0, #fbc7d4);
+  font-family: 'Roboto', sans-serif;
+}
+
+.emoji-game-body {
+  display: flex;
+  flex-grow: 1;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.emojis-list-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+  max-width: 900px; /* Adjust based on screen size */
+}

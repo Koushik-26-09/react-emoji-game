@@ -1,0 +1,56 @@
+/* Write your code here. */
+.nav-bar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff33; /* Transparent white */
+  height: 80px;
+  padding: 0 30px;
+}
+
+.logo-and-title-container {
+  display: flex;
+  align-items: center;
+}
+
+.emoji-logo {
+  width: 40px;
+  height: 40px;
+  margin-right: 10px;
+}
+
+.title {
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.scores-container {
+  display: flex;
+  align-items: center;
+  font-size: 20px;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.score {
+  margin-right: 25px;
+}
+
+.top-score {
+  margin: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .nav-bar-container {
+    padding: 0 50px;
+  }
+
+  .title {
+    font-size: 32px;
+  }
+
+  .scores-container {
+    font-size: 24px;
+  }
+}

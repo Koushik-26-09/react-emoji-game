@@ -1,0 +1,43 @@
+/* Write your code here. */
+.emoji-card {
+  margin: 10px;
+}
+
+.emoji-button {
+  background-color: #ffffff33; /* Transparent white background */
+  border: 1px solid #ffffff30; /* Subtle white border */
+  border-radius: 12px;
+  padding: 15px;
+  width: 120px;
+  height: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  outline: none;
+  transition: transform 0.3s, box-shadow 0.3s;
+  backdrop-filter: blur(5px); 
+  -webkit-backdrop-filter: blur(5px);
+}
+
+.emoji-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.emoji-image {
+  width: 80px;
+  height: 80px;
+}
+
+@media screen and (min-width: 768px) {
+  .emoji-button {
+    width: 150px;
+    height: 150px;
+    padding: 20px;
+  }
+  .emoji-image {
+    width: 100px;
+    height: 100px;
+  }
+}

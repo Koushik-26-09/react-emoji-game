@@ -1,0 +1,105 @@
+/* Write your code here. */
+.win-or-lose-card {
+  background-color: #ffffff33; /* Transparent white background */
+  border: 1px solid #ffffff30;
+  border-radius: 12px;
+  padding: 30px;
+  max-width: 450px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+}
+
+.image-section {
+  order: 1; /* Image first on mobile/small screen */
+  margin-bottom: 20px;
+}
+
+.win-or-lose-image {
+  width: 180px;
+  height: 180px;
+}
+
+.details-section {
+  order: 2; /* Details second on mobile/small screen */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  color: #ffffff;
+}
+
+.game-status {
+  font-size: 36px;
+  font-weight: 700;
+  color: #3d3d3d; /* Text color matching the design */
+  margin-bottom: 5px;
+}
+
+.score-label {
+  font-size: 20px;
+  font-weight: 500;
+  color: #3d3d3d;
+  margin-bottom: 5px;
+}
+
+.final-score {
+  font-size: 48px;
+  font-weight: 700;
+  color: #6a59ff; /* Primary purple color */
+  margin-bottom: 20px;
+}
+
+.play-again-button {
+  background-color: #ffce27; /* Yellow button */
+  color: #3d3d3d;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  outline: none;
+  transition: background-color 0.3s;
+}
+
+.play-again-button:hover {
+  background-color: #fca311; /* Slightly darker yellow on hover */
+}
+
+/* Desktop/Large Screen Layout */
+@media screen and (min-width: 768px) {
+  .win-or-lose-card {
+    flex-direction: row;
+    padding: 40px;
+    max-width: 700px;
+  }
+
+  .image-section {
+    order: 2; /* Image second on desktop */
+    margin-left: 30px;
+    margin-bottom: 0;
+  }
+
+  .details-section {
+    order: 1; /* Details first on desktop */
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .win-or-lose-image {
+    width: 250px;
+    height: 250px;
+  }
+
+  .game-status {
+    font-size: 48px;
+  }
+
+  .final-score {
+    font-size: 64px;
+  }
+}
